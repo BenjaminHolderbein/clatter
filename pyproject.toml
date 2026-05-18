@@ -1,0 +1,17 @@
+[project]
+name = "clatter"
+version = "0.1.0"
+description = "Talk between cmux surfaces."
+requires-python = ">=3.10"
+license = "Unlicense"
+license-files = ["LICENSE"]
+
+[project.scripts]
+clatter = "clatter.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["clatter*"]
